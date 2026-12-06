@@ -1,9 +1,9 @@
-# Spontagunous | Bespoke Voice AI for Dental Practices
+# Spontagunous | AI Voice Receptionist for Dental Clinics
 
 Bespoke vocal AI receptionists and custom admin command portals tailored for modern dental and healthcare clinics.
 
 - **Website:** [spontagunous.syamraj.in](https://spontagunous.syamraj.in/)
-- **Product Route:** [spontagunous.syamraj.in/bespoke-voice-ai](https://spontagunous.syamraj.in/bespoke-voice-ai/)
+- **Landing Page:** [spontagunous.syamraj.in/bespoke-ai-receptionist/](https://spontagunous.syamraj.in/bespoke-ai-receptionist/)
 - **Founder:** [Syamraj](https://syamraj.in/)
 
 ---
@@ -18,6 +18,6 @@ Bespoke vocal AI receptionists and custom admin command portals tailored for mod
 ---
 
 ## Deployment & Hosting
-This site is built with [Hugo](https://gohugo.io/) and automatically deployed to GitHub Pages via GitHub Actions.
-- **Custom Domain:** `spontagunous.syamraj.in`
-- **Root Redirect:** Visitors to `spontagunous.syamraj.in` are routed to `/bespoke-voice-ai/`.
+This repository is a standalone static HTML/CSS/JS website deployed directly to GitHub Pages.
+- **Custom Domain:** `spontagunous.syamraj.in` (`CNAME`)
+- **Root Redirect:** Visitors to `spontagunous.syamraj.in` are routed to `/bespoke-ai-receptionist/`.
